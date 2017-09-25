@@ -15,7 +15,7 @@ The game ends, if one faction conquers all planets in all solar systems and defe
 If the game has ended, a new season will start, probably with a changed set of rules.
 
 
-# Roleplaying elements
+# Roleplaying Elements
 
 ## Character Creation
 If a player joins galactic war for the first time of the running season, he needs to choose a faction. A player can not change this faction for the running game (but of course he can choose a different one in the next season). 
@@ -24,7 +24,17 @@ Upon character generation, the server will offer the player 5 randomly generated
 
 The created character starts with the lowest rank of the factions hierarchy, with 0 experience points and with a starting amount of credits.
 
-If a character dies, the player can create a new character (while skipping the faction selection).
+If a character dies, the player can create a new character (while skipping the faction selection). To prevent your character from dying, you can perform a recall.
+
+## Recalling
+> In order to understand the world, one has to turn away from it on occasion.<br>
+> _― Albert Camus_
+
+Not every battle is a life-or-death struggle. If your opponent has outmached you and is preparing his final strike, you still have the chance to perform an emergency recall. If you activate it, it works like a teleport. Once it has charged up, it brings you back into your homeworlds, where you are safe. Match-wise it has the same effect as dying, but you can keep your experience, rank and credits. Especially in team games it's a mixed blessing. Recalling will give up your position and endanger your teammates. So proof yourself. What are you? Coward or killer?
+
+## Ranks & XP
+With every battle you survive, you will gain experience. With enough experience you will be promoted to higher ranks in your faction. For now, the rank is just the galactic war-counterpart of your global rating.
+
 
 ## Credits & Reinforcements
 Reinforcements are not yet implemented.
@@ -57,6 +67,6 @@ Planet in reach | A planet is in reach, <br> a) if the attacker's faction alread
 No running assault | A player can't start an assault on a planet, if there is an unfinished assault in progress.
 Protected | After every assault, a planet is protected from further assaults for a short period of time.
 
-## Participant gathering
+## Participant Gathering
 ## Match 
-## Result processing
+## Result Processing
