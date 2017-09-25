@@ -75,7 +75,7 @@ The game progresses time based. The more participants in the battle, the faster 
 It is important to understand that it is not required to have equal numbers of attackers and defenders to enter the match phase.
 
 ## Match
-_Note: This phase is skipped if there participan gathering phase ends with 0 attackers or 0 defenders._
+_Note: This phase is skipped if the participant gathering phase ends with 0 attackers or 0 defenders._
 
 The galactic war server starts matchmaking with the participants of the assault. It sets up the map (corresponding to the planet), the featured mod (faf with some additional gw-elements), the teams, etc.
 
