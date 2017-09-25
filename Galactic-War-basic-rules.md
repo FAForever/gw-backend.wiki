@@ -68,5 +68,9 @@ No running assault | A player can't start an assault on a planet, if there is an
 Protected | After every assault, a planet is protected from further assaults for a short period of time.
 
 ## Participant Gathering
+Once the assault is set up, the game progress is 0% and the initiator is set up as an attacker. Depending on the map size of this planet, a predefined number of defenders and additional attackers can join the assault. The phase ends and the match starts if the game is full (all slots are occupied) or if the time triggered progress has reached 100%. Until then every attacker or defender can leave the assault. However, if the last attacker leaves the assault, the defenders win automatically.
+
+The game progresses time based. The more participants in the battle, the faster the progress goes along. Especially relative superior numbers on any side (i.e. 4 attackers on 1 defender) makes the progress increase faster. This adds some tactical elements about how to split the faction player resources.
+
 ## Match 
 ## Result Processing
