@@ -72,5 +72,13 @@ Once the assault is set up, the game progress is 0% and the initiator is set up 
 
 The game progresses time based. The more participants in the battle, the faster the progress goes along. Especially relative superior numbers on any side (i.e. 4 attackers on 1 defender) makes the progress increase faster. This adds some tactical elements about how to split the faction player resources.
 
-## Match 
+It is important to understand that it is not required to have equal numbers of attackers and defenders to enter the match phase.
+
+## Match
+_Note: This phase is skipped if there participan gathering phase ends with 0 attackers or 0 defenders._
+
+The galactic war server starts matchmaking with the participants of the assault. It sets up the map (corresponding to the planet), the featured mod (faf with some additional gw-elements), the teams, etc.
+
+
 ## Result Processing
+After the match, the winning faction becomes or remains owner of the planet. The planet is now protected for a short period of time. Surviving characters now gain experience and credits based on their achievements (did they win? did they kill an enemy ACU? etc.)
