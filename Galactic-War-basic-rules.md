@@ -37,7 +37,7 @@ This makes the planetary assault *the* key process in Galactic War.
 
 ## Summary
 
-Phase | Summary
+Phase | Short description
 ----- | -------
 Initiation | A new assault is validated and set up
 Participant gathering | Attackers and defenders join or leave the assault until the timer runs out
@@ -51,9 +51,10 @@ To conquer a planet, every active character can start an assault on any planet, 
 
 Condition | Description
 --------- | -----------
+Free for battle | The initiating character can not be participating in another assault at the same time.
 Not your planet | The planet is currently owned by a different faction than the attacker's faction.
 Planet in reach | A planet is in reach, <br> a) if the attacker's faction already owns a planet in the same solar system or <br> b) if the attacker's faction owns a solar system (= all planets of it), which is connected to the solar system of the selected planet.
-Free for battle | A player can't start an assault on a planet, if there is an unfinished assault in progress.
+No running assault | A player can't start an assault on a planet, if there is an unfinished assault in progress.
 Protected | After every assault, a planet is protected from further assaults for a short period of time.
 
 ## Participant gathering
