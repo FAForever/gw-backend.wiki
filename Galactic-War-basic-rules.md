@@ -1,3 +1,4 @@
+# General set-up
 ## Playing Field: The Universe
 The universe is initially created from 300 randomly placed solar systems. Each solar system has 5-7 planets. Planets have a few attributes like the distance to their sun, the size, the main ground on the surface which will impact the kind of FA map, that will be chosen for battles on this planet.
 
@@ -14,6 +15,8 @@ The game ends, if one faction conquers all planets in all solar systems and defe
 If the game has ended, a new season will start, probably with a changed set of rules.
 
 
+# Roleplaying elements
+
 ## Character Creation
 If a player joins galactic war for the first time of the running season, he needs to choose a faction. A player can not change this faction for the running game (but of course he can choose a different one in the next season). 
 
@@ -23,8 +26,36 @@ The created character starts with the lowest rank of the factions hierarchy, wit
 
 If a character dies, the player can create a new character (while skipping the faction selection).
 
-
-## Planetary Assault
-
-
 ## Credits & Reinforcements
+Reinforcements are not yet implemented.
+
+
+# Planetary Assault
+
+To conquer a planet, a faction needs to run a successfull assault on a planet.
+This makes the planetary assault *the* key process in Galactic War. 
+
+## Summary
+
+Phase | Summary
+----- | -------
+Initiation | A new assault is validated and set up
+Participant gathering | Attackers and defenders join or leave the assault until the timer runs out
+Match | The assault is played out in a Forged Alliance match
+Result processing | Parsing the match results and applying them to the universe
+
+
+## Initiation
+
+To conquer a planet, every active character can start an assault on any planet, if the following conditions are met:
+
+Condition | Description
+--------- | -----------
+Not your planet | The planet is currently owned by a different faction than the attacker's faction.
+Planet in reach | A planet is in reach, <br> a) if the attacker's faction already owns a planet in the same solar system or <br> b) if the attacker's faction owns a solar system (= all planets of it), which is connected to the solar system of the selected planet.
+Free for battle | A player can't start an assault on a planet, if there is an unfinished assault in progress.
+Protected | After every assault, a planet is protected from further assaults for a short period of time.
+
+## Participant gathering
+## Match 
+## Result processing
