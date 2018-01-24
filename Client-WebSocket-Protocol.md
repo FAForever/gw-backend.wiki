@@ -3,5 +3,5 @@
 * Server side events don't require acknowledgements
 
 # Establishing connection
-* Call the websocket URL and add an accessToken as a GET-parameter (i.e. http://localhost/websocket?accessToken=xxx)
+* Call the websocket URL and add an accessToken as a GET-parameter (i.e. http://localhost/websocket?access_token=xxx)
 * If the login is valid, the server will respond with a HelloMessage, that contains your character id (nullable) and the battle your character is currently participating (nullable). Additional information needs to be obtained using the REST API.
